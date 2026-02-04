@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "F+S/tvau3gk=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\sismt\\OneDrive\\Documentos\\Desarrollo\\C#\\SpaceInvation\\SpaceInvation.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sismt\\.nuget\\packages\\raylib-cs\\7.0.2\\raylib-cs.7.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}
